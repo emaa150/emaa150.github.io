@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Política de privacidad · Búnker</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1e293b; --muted:#64748b; --bg:#f8fafc; --card:#fff; --line:#e2e8f0; --accent:#6366f1; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e2e8f0; --muted:#94a3b8; --bg:#0f172a; --card:#1e293b; --line:#334155; --accent:#818cf8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 16px/1.65 system-ui, "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; margin: 24px 0; }
+  .card strong { color: var(--accent); }
+  a { color: var(--accent); }
+  nav { margin-bottom: 28px; font-size: .9rem; }
+  footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><strong>Español</strong> · <a href="../privacy/" hreflang="en">English</a></nav>
+
+  <h1>Política de privacidad de Búnker</h1>
+  <p class="muted">Editor: Ema Software · Vigente desde el 15 de diciembre de 2026</p>
+
+  <div class="card">
+    <p><strong>En resumen:</strong> Búnker no recopila, no envía y no comparte ningún dato. La app no se conecta a internet para nada: tus contraseñas quedan solamente en tu PC, cifradas.</p>
+  </div>
+
+  <h2>1. Qué datos recopilamos</h2>
+  <p>Ninguno. Búnker no tiene cuentas de usuario ni servidores, y no incluye telemetría, analíticas, publicidad ni informes de errores automáticos. No sabemos quién usa la app, cuándo ni cómo.</p>
+
+  <h2>2. Dónde se guardan tus datos</h2>
+  <p>Todo lo que cargás en Búnker (contraseñas, usuarios, sitios, notas, etiquetas) se guarda en un archivo cifrado (<code>.pvault</code>) en la carpeta de tu PC que vos elegís. La app también guarda en tu PC sus ajustes: preferencias y rutas de archivos recientes, sin ningún secreto.</p>
+  <p>Si elegís guardar la bóveda en una carpeta sincronizada con la nube (OneDrive, Google Drive, Dropbox), ese servicio va a subir el archivo <strong>cifrado</strong>. Búnker te avisa cuando pasa. Esa sincronización la hace ese servicio, no Búnker.</p>
+
+  <h2>3. Cómo se protegen</h2>
+  <ul>
+    <li>La bóveda se cifra con XChaCha20-Poly1305 (256 bits). Tu contraseña maestra se procesa con Argon2id, que hace muy costosos los ataques por fuerza bruta.</li>
+    <li>Tu contraseña maestra nunca se guarda ni sale de tu PC. Si la olvidás, solamente tu código de recuperación permite volver a entrar: nosotros no tenemos forma de recuperarla.</li>
+    <li>Al bloquear la app, las claves se borran de la memoria. Lo que copiás al portapapeles se borra solo y no queda en el historial de Windows.</li>
+  </ul>
+
+  <h2>4. Sin conexión a internet</h2>
+  <p>Búnker no contiene código de red: no tiene actualizador automático, no descarga íconos ni recursos externos y no se comunica con ningún servidor. Además, una política de seguridad interna bloquea cualquier conexión, y la app puede crear una regla del Firewall de Windows que la bloquea también a nivel del sistema.</p>
+  <p>La pantalla "Tu privacidad" incluye una prueba opcional que intenta conectarse a una dirección reservada que no existe en internet (192.0.2.1), para que compruebes que el bloqueo funciona. Esa prueba no envía datos.</p>
+
+  <h2>5. Windows Hello</h2>
+  <p>Si activás el desbloqueo con Windows Hello, el reconocimiento de rostro, huella o PIN lo hace Windows. Búnker nunca recibe ni guarda datos biométricos: sólo recibe de Windows la confirmación de que fuiste vos, mediante una clave que queda en el chip de seguridad (TPM) de tu PC.</p>
+
+  <h2>6. Importar contraseñas</h2>
+  <p>Cuando importás un archivo de KeePass, CSV o Excel, se lee y se procesa en tu PC. Nada se envía a ningún lado. Si lo pedís, la app puede borrar el archivo original después de importarlo.</p>
+
+  <h2>7. Microsoft Store</h2>
+  <p>Si instalás Búnker desde el Microsoft Store, Microsoft procesa los datos de la descarga y de las actualizaciones según su propia <a href="https://privacy.microsoft.com/es-es/privacystatement">declaración de privacidad</a>. Ema Software sólo recibe de Microsoft informes agregados: cantidad de instalaciones y, según la configuración de diagnóstico de tu Windows, reportes de fallos generados por Windows. Búnker no agrega nada a esos informes.</p>
+
+  <h2>8. Menores de edad</h2>
+  <p>Búnker no recopila datos de nadie, tampoco de menores de edad.</p>
+
+  <h2>9. Cambios en esta política</h2>
+  <p>Si esta política cambia, la nueva versión se publica en esta misma página con su fecha de vigencia. Un cambio que implique recopilar datos va a requerir tu acción explícita dentro de la app.</p>
+
+  <h2>10. Contacto</h2>
+  <p>Para consultas sobre esta política, abrí un tema en <a href="https://github.com/emaa150/emaa150.github.io/issues">github.com/emaa150/emaa150.github.io/issues</a>.</p>
+
+  <footer class="muted">© 2026 Ema Software · Búnker, gestor de contraseñas 100&nbsp;% local.</footer>
+</main>
+</body>
+</html>
