@@ -27,10 +27,10 @@
   <nav><a href="../privacidad/" hreflang="es">Español</a> · <strong>English</strong></nav>
 
   <h1>Búnker Privacy Policy</h1>
-  <p class="muted">Publisher: Ema Software · Effective December 15, 2026</p>
+  <p class="muted">Publisher: Ema Software · Effective December 22, 2026</p>
 
   <div class="card">
-    <p><strong>In short:</strong> Búnker does not collect, send or share any data. The app never connects to the internet: your passwords stay only on your PC, encrypted.</p>
+    <p><strong>In short:</strong> Búnker does not collect, send or share any data. The app never connects to the internet. Your passwords stay encrypted on your PC, unless you decide to take the file elsewhere.</p>
   </div>
 
   <h2>1. What data we collect</h2>
@@ -38,7 +38,7 @@
 
   <h2>2. Where your data is stored</h2>
   <p>Everything you store in Búnker (passwords, usernames, sites, notes, tags) is saved in an encrypted file (<code>.pvault</code>) in the folder on your PC that you choose. The app also keeps its settings on your PC: preferences and recent file paths, with no secrets.</p>
-  <p>If you choose to keep the vault in a cloud-synced folder (OneDrive, Google Drive, Dropbox), that service will upload the <strong>encrypted</strong> file. Búnker warns you when that happens. The sync is done by that service, not by Búnker.</p>
+  <p>If you choose to use your vault on another PC, you can keep it in a synced folder (OneDrive, Google Drive, Dropbox), upload it to Google Drive with your browser, or send a copy. The file is always <strong>encrypted</strong> and is carried by the service you choose, under its own policy. Búnker warns you first and receives nothing. That service may keep earlier versions of the file.</p>
 
   <h2>3. How it is protected</h2>
   <ul>
@@ -50,6 +50,7 @@
   <h2>4. No internet connection</h2>
   <p>Búnker contains no networking code: there is no automatic updater, it doesn't download icons or external resources, and it doesn't talk to any server. On top of that, an internal security policy blocks any connection, and the app can create a Windows Firewall rule that also blocks it at the system level.</p>
   <p>The "Your privacy" screen includes an optional test that tries to connect to a reserved address that doesn't exist on the internet (192.0.2.1), so you can check that the block works. The test sends no data.</p>
+  <p>If you ask it to, Búnker opens the Google Drive page in your browser. It adds no data to that address. To recognize a vault you downloaded, it looks for .pvault files in your Downloads folder while the "Get from Google Drive" window is open.</p>
 
   <h2>5. Windows Hello</h2>
   <p>If you enable unlocking with Windows Hello, face, fingerprint or PIN recognition is performed by Windows. Búnker never receives or stores biometric data: it only receives confirmation from Windows that it was you, through a key kept in your PC's security chip (TPM).</p>
@@ -69,7 +70,7 @@
   <h2>10. Contact</h2>
   <p>For questions about this policy, open an issue at <a href="https://github.com/emaa150/emaa150.github.io/issues">github.com/emaa150/emaa150.github.io/issues</a>.</p>
 
-  <footer class="muted">© 2026 Ema Software · Búnker, a 100% local password manager.</footer>
+  <footer class="muted">© 2026 Ema Software · Búnker, a local password manager.</footer>
 </main>
 </body>
 </html>
